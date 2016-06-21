@@ -14,6 +14,10 @@ We intend to combine the coding sprint with the lattice meeting (to be confirmed
 
 ## Coding Projects
 
+- BKZ 2.0
+- Enumeration
+- Self-Dual BKZ
+- Sieving
 
 ## Programme
 
