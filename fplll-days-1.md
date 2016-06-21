@@ -15,6 +15,13 @@ We intend to combine the coding sprint with the lattice meeting (to be confirmed
 ## Coding Projects
 
 
+## Programme
+
+- Monday, 20. June, 9:30: planning meeting
+- Tuesday, 21. June, 9:30: Michael on DBKZ
+- Wednesday, 22. June, 9:30: Gilles on HPLLL, Martin on fpylll
+- Thursday, 23. June, 9:30: Marc on enumeration
+- Friday, 24. June, 9:30: TBC
 
 ## Confirmed Attendees
 
