@@ -33,6 +33,7 @@ We intend to combine the coding sprint with the lattice meeting (to be confirmed
 - Shi Bai
 - Léo Ducas
 - Damien Stéhle
+- Marc Stevens
 - Gilles Villard
 - Michael Walter
 
