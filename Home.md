@@ -2,5 +2,6 @@ Welcome to the fplll wiki!
 
 # Workshops / Coding Springs
 
-- [fplll days 2](fplll-days-2)
-- [fplll days 1](fplll-days-1)
+- [fplll days 3](fplll-days-3), July 6-14, 2017, Amsterdam
+- [fplll days 2](fplll-days-2), December 19-22, 2016, Lyon
+- [fplll days 1](fplll-days-1), June 20-24, 2016, Lyon
