@@ -7,15 +7,15 @@
 
 CWI Amsterdam, Netherlands
 
-# Format
+## Format
 
 The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sagemath.org/Workshops) which are semi-regularly organised by the [SageMath](http://sagemath.org) community. The idea is simply to get a bunch of motivated developers in a room to work on code. We also schedule the occasional talk but the focus is on collaborative development of lattice algorithms.
  
-# Coding Projects
+## Coding Projects
 
 - **add your ideas here**
 
-# Tentative Programme
+## Tentative Programme
 
 - July 6 (Thursday): Tutorials/Getting people up to speed
 - July 7 (Friday): Tutorials/Getting people up to speed
@@ -26,7 +26,7 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 - July 13 (Thursday):
 - July 14 (Friday):
 
-# Confirmed Attendees
+## Confirmed Attendees
 
 - Martin Albrecht
 - Léo Ducas
