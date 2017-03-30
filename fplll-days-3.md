@@ -13,7 +13,47 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
  
 ## Coding Projects
 
-- **add your ideas here**
+**add your ideas here**
+
+### Software Engineering/Design
+
+- Profiling the library and finding bottlenecks
+- Optimisations (for various target architectures)
+- Benchmark(et)ing infrastructure to detect performance regressions/improvements
+- Refactoring to make the code more modular/easier to understand
+- Function-level and high-level documentation
+
+### GSO
+
+- SIMD implementation for machine doubles
+- Givens rotation
+- Seisen size-reduction
+
+### Pruning
+
+- Improve handling of corner cases
+- Refactor **TODO** more details needed
+
+### Enumeration
+
+- Enumeration with discrete pruning
+- GPU implementation of enumeration (e.g. using extenum interface)
+- Multicore implementation of enumeration (e.g. using extenum interface)
+
+### Sieving
+
+- Implement a BKZ-variant that actually uses sieving
+
+### BKZ
+
+- Progressive BKZ
+
+### Fpylll
+
+- Check coverage of FPLLL coverage, what is and isn't covered by FPYLLL? For example, sieving is not.
+- Refactoring to make the code more modular/easier to understand
+- Function-level and high-level documentation
+- Automatized attacks/scripts for challenges: SVP, LWE, NTRU
 
 ## Tentative Programme
 
