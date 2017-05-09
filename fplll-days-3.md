@@ -15,12 +15,14 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 
 - Set-up (installation, copmpilation, dependencies) [Martin ?]
 - Contributing (git, pull-request, tests, style checks, ...) [Martin ?]
-- Project structure (modules, dependencies, templating for float types, and wrapper) [Shi ?]
+- Project structure (modules, dependencies, templating for float types) [Shi ?]
 - The LLL module + Wrapper [Shi ?]
 - The BKZ/sdBKZ module [Michael ?]
 - The pruning module (current functionality, limitations) [Leo]
 - The enumeration module (de-recursification by templates, improved ordering of operation, sub-solutions and auxiliary solutions) [Marc ?]
-- Cython layer, Python interface, and advanced BKZ/enum in python [Martin ?]
+- Precomputed BKZ strategies [Leo]
+- Cython layer, Python interface [Martin]
+- Advanced tweaking of BKZ/enum in Python [Leo]
 
  
 ## Coding Projects
