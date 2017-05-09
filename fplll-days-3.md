@@ -10,6 +10,15 @@ CWI Amsterdam, Netherlands
 ## Format
 
 The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sagemath.org/Workshops) which are semi-regularly organised by the [SageMath](http://sagemath.org) community. The idea is simply to get a bunch of motivated developers in a room to work on code. We also schedule the occasional talk but the focus is on collaborative development of lattice algorithms.
+
+## Tutorial Session
+- Project structure (modules, dependencies, templating for float types, and wrapper)
+- Contributing (git, pull-request, tests, style checks, ...)
+- The pruning module (current functionality, limitations)
+- The enumeration module (de-recursification by templates, 
+  improved ordering of operation, sub-solutions and auxiliary solutions)
+- Python wrapping and advanced BKZ/enum in python
+
  
 ## Coding Projects
 
