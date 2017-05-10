@@ -18,7 +18,7 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 - Project structure (modules, dependencies, templating for float types) [Shi ?]
 - The GSO module [Koen]
 - The LLL module + Wrapper [Guillaume]
-- The BKZ/sdBKZ module [Michael ?]
+- The BKZ/sdBKZ module [Michael]
 - The pruning module (current functionality, limitations) [Leo]
 - The enumeration module (de-recursification by templates, improved ordering of operation, sub-solutions and auxiliary solutions) [Marc ?]
 - Precomputed BKZ strategies [Leo]
