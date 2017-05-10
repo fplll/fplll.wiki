@@ -47,7 +47,7 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 ### Pruning
 
 - Improve handling of corner cases
-- Refactor **TODO** more details needed
+- Re-factor (improve and simplify interface, unfix array dimension (template?), templating recursions ?)
 
 ### Enumeration
 
@@ -73,18 +73,29 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 ## Tentative Programme
 
 - July 6 (Thursday): Tutorials/Getting people up to speed
-- July 7 (Friday): Tutorials/Getting people up to speed
+- July 7 (Friday): Tutorials/Getting people up to speed. Discussing projects and teams.
 
-- July 10 (Monday):
-- July 11 (Tuesday):
-- July 12 (Wednesday):
-- July 13 (Thursday):
-- July 14 (Friday):
+- July 10 (Monday): Finalizing teams and projects. Coding - pizza - coding.
+- July 11 (Tuesday): Coding - picnic in the park - coding. 
+- July 12 (Wednesday): Coding - ramen - coding - downtown dinner.
+- July 13 (Thursday): Coding - more pizzas - coding.
+- July 14 (Friday Morning only): Coding - wrap-up discussion.
 
-## Confirmed Attendees
+## Attendees
 
 - Martin Albrecht
 - Léo Ducas
 - Marc Stevens
+- Shi Bai
+- Guillaume Bonnoron
+- Koen de Boer
+- Michael Walter (To be confirmed)
+- Kostas Draziotis
+- Gottfried Herold
+- Elena Kirshanova
+- Vaggelis Daravigkas
+- Thomas Prest
+- Fernando Virdia
+
 
 If you'd like to attend, please send an e-mail to one of the maintainers of fplll.
