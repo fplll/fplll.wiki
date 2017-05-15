@@ -15,7 +15,7 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 
 - Set-up (installation, compilation, dependencies) [Martin]
 - Contributing (git, pull-request, tests, style checks, ...) [Martin]
-- Project structure (modules, dependencies, templating for float types) [Shi ?]
+- Project structure (modules, dependencies, templating for float types) [Shi]
 - The GSO module [Koen]
 - The LLL module + Wrapper [Guillaume]
 - The BKZ/sdBKZ module [Michael]
