@@ -89,7 +89,7 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 - Shi Bai
 - Guillaume Bonnoron
 - Koen de Boer
-- Michael Walter (To be confirmed)
+- Michael Walter
 - Kostas Draziotis
 - Gottfried Herold
 - Elena Kirshanova
