@@ -5,7 +5,7 @@
 
 ## Location
 
-CWI Amsterdam, Netherlands
+CWI Amsterdam, The Netherlands
 
 ## Format
 
