@@ -18,7 +18,7 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 - Project structure (modules, dependencies, templating for float types) [Shi]
 - c++ 11 tricks (Templates, Overloading, Move operations) [Marc]
 - The GSO module [Koen]
-- The LLL module + Wrapper [Volonteeer needed]
+- The LLL module + Wrapper [Shi]
 - The BKZ/sdBKZ module [Michael]
 - The pruning module (current functionality, limitations) [Leo]
 - The enumeration module (de-recursification by templates, improved ordering of operation, sub-solutions and auxiliary solutions) [Marc]
@@ -97,6 +97,8 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 - Vaggelis Daravigkas
 - Thomas Prest
 - Fernando Virdia
+- Chitchanok Chuengsatiansup
+- Laurent Grémy ?
 
 
 If you'd like to attend, please send an e-mail to one of the maintainers of fplll.
