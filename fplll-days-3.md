@@ -66,6 +66,7 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 
 ### Fpylll
 
+- Extend interface to cover LLL on Gram Matrices
 - Check coverage of FPLLL coverage, what is and isn't covered by FPYLLL? For example, sieving is not.
 - Refactoring to make the code more modular/easier to understand
 - Function-level and high-level documentation
