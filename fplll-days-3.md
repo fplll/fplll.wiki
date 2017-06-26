@@ -72,6 +72,11 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 - Function-level and high-level documentation
 - Automatized attacks/scripts for challenges: SVP, LWE, NTRU
 
+### Sage
+
+- Improve fpylll integration into Sage, e.g. use fpylll's CVP code [here](http://doc.sagemath.org/html/en/reference/modules/sage/modules/free_module_integer.html#sage.modules.free_module_integer.FreeModule_submodule_with_basis_integer.closest_vector)
+- Add documentation on how to use fpylll from Sage.
+
 ## Tentative Programme
 
 - July 6 (Thursday): Tutorials/Getting people up to speed
