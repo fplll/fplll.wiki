@@ -19,9 +19,12 @@ Thu, Jul 6 :
 - 10:00  Set-up (install...) 		[Martin]
 - 10:45  Project structure   		[Shi]
 - 11:30  Contributing        		[Martin]
+
 12:30  Lunch Break (@ CWI restaurant)
+
 - 14:00  The GSO module 	   	[Koen]
 - 14:45  The LLL module + Wrapper 	[Shi]
+
 15:30  break
 - 16:00  c++ 11 tricks       		[Marc]
 
@@ -30,9 +33,12 @@ Fri, Jul 7 :
 - 10:00  The BKZ/sdBKZ module 		[Michael]
 - 10:45  Cython layer, Python interface [Martin]
 - 11:30  Tuning BKZ/enum in Python 	[Leo]
+
 12:30  Lunch Break (@ Polder ?)
+
 - 14:00  Tuple-sieve 			[Gottfried]
 - 14:50  The Pruning module 		[Leo]
+
 15:30  Break
 - 16:00  The enumeration module 	[Marc]
 
