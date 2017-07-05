@@ -97,18 +97,18 @@ Fri, Jul 7 :
 
 ## Tentative Programme
 
-- July 6 (Thursday): Tutorials/Getting people up to speed
-- July 7 (Friday): Tutorials/Getting people up to speed. Discussing projects and teams.
+- July 6 (Thursday): Tutorials
+- July 7 (Friday): Tutorials, Discussing projects and teams.
 
-- July 10 (Monday): Finalizing teams and projects. Coding - pizza - coding.
-- July 11 (Tuesday): Coding - picnic in the park - coding. 
-- July 12 (Wednesday): Coding - ramen - coding - downtown dinner.
-- July 13 (Thursday): Coding - more pizzas - coding.
+- July 10 (Monday): Finalizing teams and projects. Coding - coding.
+- July 11 (Tuesday): Coding. 
+- July 12 (Wednesday): Coding.
+- July 13 (Thursday): Coding.
 - July 14 (Friday Morning only): Coding - wrap-up discussion.
 
 ## Attendees
 
-Martin Albrecht
+- Martin Albrecht
 - Shi Bai
 - Koen de Boer
 - Chitchanok Chuengsatiansup
