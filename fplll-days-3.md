@@ -108,21 +108,22 @@ Fri, Jul 7 :
 
 ## Attendees
 
-- Martin Albrecht
-- Léo Ducas
-- Marc Stevens
+Martin Albrecht
 - Shi Bai
-- Guillaume Bonnoron
 - Koen de Boer
-- Michael Walter
-- Kostas Draziotis
-- Gottfried Herold
-- Elena Kirshanova
-- Vaggelis Daravigkas
-- Thomas Prest
-- Fernando Virdia
 - Chitchanok Chuengsatiansup
-- Laurent Grémy ?
+- Vaggelis Daravigkas
+- Leo Ducas
+- Kostas Draziotis
+- Laurent Grémy
+- Gottfried Herold
+- Pierre Karpman
+- Elena Kirshanova
+- Matthias Minihold
+- Eamonn Postlethwaite 
+- Thomas Prest
+- Marc Stevens
+- Fernando Virdia
+- Michael Walter
 
-
-If you'd like to attend, please send an e-mail to one of the maintainers of fplll.
+Registration is closed.
