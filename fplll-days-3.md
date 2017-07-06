@@ -58,6 +58,7 @@ Fri, Jul 7 :
 - Function-level and high-level documentation
 - Investigate if we can remove `typedef`s in `nr.h` to make code more explicit
 - Investigate if we can drop `MatrixRow` or document why it is needed
+- Template `ZZ_mat<Z_NR<mpz_t>>` instead of `ZZ_mat<mpz_t>` (?)
 
 
 ### GSO
