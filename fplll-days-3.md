@@ -15,8 +15,8 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 
 
 Thu, Jul 6 :
-- 09:30am  Chat over Coffee
-- 10:00  Set-up (install...) 		[Martin]
+- 09:30  Chat over Coffee
+- 10:00  [Installation, Compilation, Dependencies](./fplll-days-3-talk-01-setup.pdf) [Martin]
 - 10:45  Project structure   		[Shi]
 - 11:30  Contributing        		[Martin]
 
@@ -26,7 +26,7 @@ Thu, Jul 6 :
 - 14:45  The LLL module + Wrapper 	[Shi]
 
 15:30  break
-- 16:00  c++ 11 tricks       		[Marc]
+- 16:00  C++ 11 tricks       		[Marc]
 
 Fri, Jul 7 :
 
