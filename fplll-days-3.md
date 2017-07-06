@@ -18,7 +18,7 @@ Thu, Jul 6 :
 - 09:30  Chat over Coffee
 - 10:00  [Installation, Compilation, Dependencies](./fplll-days-3-talk/01-setup.pdf) [Martin]
 - 10:45  Project structure   		[Shi]
-- 11:30  Contributing        		[Martin]
+- 11:30  [Contributing](./fplll-days-3-talk/03-setup.pdf)        		[Martin]
 
 12:30  Lunch Break (@ CWI restaurant)
 
@@ -26,7 +26,7 @@ Thu, Jul 6 :
 - 14:45  The LLL module + Wrapper 	[Shi]
 
 15:30  break
-- 16:00  C++ 11 tricks       		[Marc]
+- 16:00  [C++ 11 tricks](http://www.grimm-jaud.de/images/stories/pdfs/c%2B%2B11_AnOverview.pdf)       		[Marc]
 
 Fri, Jul 7 :
 
