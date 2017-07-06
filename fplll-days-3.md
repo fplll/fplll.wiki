@@ -56,6 +56,9 @@ Fri, Jul 7 :
 - Benchmark(et)ing infrastructure to detect performance regressions/improvements
 - Refactoring to make the code more modular/easier to understand
 - Function-level and high-level documentation
+- Investigate if we can remove `typedef`s in `nr.h` to make code more explicit
+- Investigate if we can drop `MatrixRow` or document why it is needed
+
 
 ### GSO
 
