@@ -16,9 +16,9 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 
 Thu, Jul 6 :
 - 09:30  Chat over Coffee
-- 10:00  [Installation, Compilation, Dependencies](./fplll-days-3-talk/01-setup.pdf) [Martin]
+- 10:00  [Installation, Compilation, Dependencies](./fplll-days-3-talk-01-setup.pdf) [Martin]
 - 10:45  Project structure   		[Shi]
-- 11:30  [Contributing](./fplll-days-3-talk/03-setup.pdf)        		[Martin]
+- 11:30  [Contributing](./fplll-days-3-talk-03-setup.pdf)        		[Martin]
 
 12:30  Lunch Break (@ CWI restaurant)
 
