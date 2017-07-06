@@ -56,31 +56,34 @@ Fri, Jul 7 :
 - Benchmark(et)ing infrastructure to detect performance regressions/improvements
 - Refactoring to make the code more modular/easier to understand
 - Function-level and high-level documentation
-- Investigate if we can remove `typedef`s in `nr.h` to make code more explicit
-- Investigate if we can drop `MatrixRow` or document why it is needed
-- Template `ZZ_mat<Z_NR<mpz_t>>` instead of `ZZ_mat<mpz_t>` (?)
+- Investigate if we can remove `typedef`s in `nr.h` to make code more explicit (*Vaggelis*)
+- Investigate if we can drop `MatrixRow` or document why it is needed (*Vaggelis*)
+- Template `ZZ_mat<Z_NR<mpz_t>>` instead of `ZZ_mat<mpz_t>` (?)  (*Vaggelis*)
 
 
 ### GSO
 
-- SIMD implementation for machine doubles
-- Givens rotation
+- SIMD implementation for machine doubles (*Chitchanok*)
+- Givens rotation *(Thomas)*
 - Seisen size-reduction
 
-### Pruning
+### Pruning (Leo)
 
 - Improve handling of corner cases
 - Re-factor (improve and simplify interface, unfix array dimension (template?), templating recursions ?)
+
 
 ### Enumeration
 
 - Enumeration with discrete pruning
 - GPU implementation of enumeration (e.g. using extenum interface)
-- Multicore implementation of enumeration (e.g. using extenum interface)
+- Multicore implementation of enumeration, thread pool (*Marc*)
+- Enumeration WTF FTW (**Michael**)
 
 ### Sieving
 
-- Implement a BKZ-variant that actually uses sieving
+- Sieving, faster, faster, faster!!!! (*Gottfried, Elena*)
+- Implement a BKZ-variant that actually uses sieving (*Eamonn*)
 
 ### BKZ
 
@@ -92,9 +95,9 @@ Fri, Jul 7 :
 - Check coverage of FPLLL coverage, what is and isn't covered by FPYLLL? For example, sieving is not.
 - Refactoring to make the code more modular/easier to understand
 - Function-level and high-level documentation
-- Automatized attacks/scripts for challenges: SVP, LWE, NTRU
+- Automatized attacks/scripts for challenges: SVP, LWE, NTRU (*Matthias*)
 
-### Sage
+### Sage (Fernando)
 
 - Improve fpylll integration into Sage, e.g. use fpylll's CVP code [here](http://doc.sagemath.org/html/en/reference/modules/sage/modules/free_module_integer.html#sage.modules.free_module_integer.FreeModule_submodule_with_basis_integer.closest_vector)
 - Add documentation on how to use fpylll from Sage.
