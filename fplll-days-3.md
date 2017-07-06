@@ -18,7 +18,7 @@ Thu, Jul 6 :
 - 09:30  Chat over Coffee
 - 10:00  [Installation, Compilation, Dependencies](./fplll-days-3-talk-01-setup.pdf) [Martin]
 - 10:45  Project structure   		[Shi]
-- 11:30  [Contributing](./fplll-days-3-talk-03-contributingpdf)        		[Martin]
+- 11:30  [Contributing](./fplll-days-3-talk-03-contributing.pdf)        		[Martin]
 
 12:30  Lunch Break (@ CWI restaurant)
 
