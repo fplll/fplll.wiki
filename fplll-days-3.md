@@ -75,7 +75,7 @@ See also the `fpllldays` tag on [fplll](https://github.com/fplll/fplll/issues?q=
 
 - Enumeration with discrete pruning
 - GPU implementation of enumeration (**Fernando**)
-- Multicore implementation of enumeration, thread pool (**Marc**)
+- Multicore implementation of enumeration, thread pool (**Marc**: [#206](https://github.com/fplll/fplll/issues/206))
 - Enumeration WTF FTW (**Michael**: [#259](https://github.com/fplll/fplll/issues/259))
 
 ### Sieving
@@ -92,7 +92,7 @@ See also the `fpllldays` tag on [fplll](https://github.com/fplll/fplll/issues?q=
 - Extend interface to cover LLL on Gram Matrices (**Koen**)
 - Check FPLLL coverage, what is and isn't covered by FPYLLL.
 - Function-level and high-level documentation
-- Automatized attacks/scripts for challenges: SVP, LWE, NTRU (**Matthias**)
+- Automatized attacks/scripts for challenges: SVP, LWE, NTRU (**Matthias**: [#253](https://github.com/fplll/fplll/issues/253))
 
 ### Sage
 
@@ -107,7 +107,7 @@ See also the `fpllldays` tag on [fplll](https://github.com/fplll/fplll/issues?q=
 - July 10 (Monday): Finalizing teams and projects. Coding - coding from 9:30am
 - July 11 (Tuesday): Coding. 
 - July 12 (Wednesday): Coding.
-- July 13 (Thursday): Coding & writing documentation
+- July 13 (Thursday): Coding & writing documentation ([#239](https://github.com/fplll/fplll/issues/239), [#235](https://github.com/fplll/fplll/issues/235))
 - July 14 (Friday Morning only): Coding - wrap-up discussion.
 
 ## Attendees
