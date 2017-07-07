@@ -30,7 +30,7 @@ Thu, Jul 6 :
 
 Fri, Jul 7 :
 
-- 10:00  The BKZ/sdBKZ module 		[Michael]
+- 10:00  [The BKZ/sdBKZ module](./fplll-days-3-talk-07-bkz.pdf) 		[Michael]
 - 10:45  [Cython layer, Python interface](./fplll-days-3-talk-08-fpylll.pdf) [Martin]
 - 11:30  Tuning BKZ/enum in Python 	[Leo]
 
