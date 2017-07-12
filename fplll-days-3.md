@@ -17,13 +17,13 @@ The idea of fplll days is inspired by the format of [Sage Days](https://wiki.sag
 Thu, Jul 6 :
 - 09:30  Chat over Coffee
 - 10:00  [Installation, Compilation, Dependencies](./fplll-days-3-talk-01-setup.pdf) [Martin]
-- 10:45  Project structure   		[Shi]
+- 10:45  [Project structure](./fplll-days-3-talk-02-structure.pdf)   		[Shi]
 - 11:30  [Contributing](./fplll-days-3-talk-03-contributing.pdf)        		[Martin]
 
 12:30  Lunch Break (@ CWI restaurant)
 
 - 14:00  The GSO module 	   	[Koen]
-- 14:45  The LLL module + Wrapper 	[Shi]
+- 14:45  [The LLL module + Wrapper](./fplll-days-3-talk-05-lll.pdf) 	[Shi]
 
 15:30  break
 - 16:00  [C++ 11 tricks](http://www.grimm-jaud.de/images/stories/pdfs/c%2B%2B11_AnOverview.pdf)       		[Marc]
