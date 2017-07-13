@@ -22,7 +22,7 @@ Thu, Jul 6 :
 
 12:30  Lunch Break (@ CWI restaurant)
 
-- 14:00  The GSO module 	   	[Koen]
+- 14:00  [The GSO module](./fplll-days-3-talk-04-gso.pdf) 	   	[Koen]
 - 14:45  [The LLL module + Wrapper](./fplll-days-3-talk-05-lll.pdf) 	[Shi]
 
 15:30  break
