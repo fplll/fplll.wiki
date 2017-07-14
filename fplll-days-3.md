@@ -40,7 +40,7 @@ Fri, Jul 7 :
 - 14:50  The Pruning module 		[Leo]
 
 15:30  Break
-- 16:00  The enumeration module 	[Marc]
+- 16:00  [The enumeration module](./fplll-days-3-talk-12-enumeration.pdf) 	[Marc]
 
  
 ## Coding Projects
