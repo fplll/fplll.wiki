@@ -36,8 +36,8 @@ TBA
 If you would like to attend, please send an e-mail to [Elena Kirshanova](http://perso.ens-lyon.fr/elena.kirshanova/) or [Gottfried Herold](http://www.cits.rub.de/personen/herold.html) for coding days or lattice-meeting (or both).
 
 ## Accomodation
-1. [Bed in City](http://www.bedincity.net/) (cheap option)
-2. [Appart-hôtel](https://www.appartcity.com/fr/appart-hotel/lyon-gerland-a-lyon.html) (more expensive)
-3. [Park Avenue](http://www.sejours-affaires.com/residence-hoteliere-aparthotel-lyon-172.html) (a bit more expensive than 2.)
+1. [Bed in City](http://www.bedincity.net/)
+2. [Appart-hôtel](https://www.appartcity.com/fr/appart-hotel/lyon-gerland-a-lyon.html)
+3. [Park Avenue](http://www.sejours-affaires.com/residence-hoteliere-aparthotel-lyon-172.html)
 
 An other list of hotels is available [here](http://www.ens-lyon.fr/LIP/index.php/useful-informations#Hotels).
