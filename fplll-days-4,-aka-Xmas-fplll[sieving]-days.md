@@ -16,6 +16,11 @@ This time, we will focus on putting together all known improvements for sieving.
 ## Coding projects
 
 - **Sieving implementation**
+- Sieving for CVP(P)
+- Near neighbor module for sieving
+  - LSH/LSF implementations
+  - Support for near neighbor libraries ([FALCONN](https://falconn-lib.org/), [NMSLIB](https://github.com/pombredanne/NMSLIB), ... - see [ANN benchmarks](http://sss.projects.itu.dk/ann-benchmarks/))
+- Make `fplll` usable on Windows...
 - Improve coverage of `fplll`
 - *Add your idea here*
 
@@ -27,10 +32,10 @@ TBA
 
 - Shi Bai
 - Léo Ducas
-- Thijs Laarhoven (?)
 - Laurent Grémy
 - Gottfried Herold
 - Elena Kirshanova
+- Thijs Laarhoven (?)
 - Damien Stehlé
 
 If you would like to attend, please send an e-mail to [Elena Kirshanova](http://perso.ens-lyon.fr/elena.kirshanova/) or [Gottfried Herold](http://www.cits.rub.de/personen/herold.html) for coding days or lattice-meeting (or both).
