@@ -22,6 +22,7 @@ This time, we will focus on putting together all known improvements for sieving.
   - Support for near neighbor libraries ([FALCONN](https://falconn-lib.org/), [NMSLIB](https://github.com/pombredanne/NMSLIB), ... - see [ANN benchmarks](http://sss.projects.itu.dk/ann-benchmarks/))
 - Make `fplll` usable on Windows...
 - Improve coverage of `fplll`
+- Unstack some issues
 - *Add your idea here*
 
 ## Programme
