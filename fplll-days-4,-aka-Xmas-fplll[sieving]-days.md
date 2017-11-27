@@ -30,7 +30,7 @@ This time, we will focus on putting together all known improvements for sieving.
 TBA
 
 ## Attendees
-
+- Mohamed Sabt
 - Shi Bai
 - Léo Ducas
 - Laurent Grémy
