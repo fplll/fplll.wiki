@@ -36,7 +36,7 @@ TBA
 - Laurent Grémy
 - Gottfried Herold
 - Elena Kirshanova
-- Thijs Laarhoven (?)
+- Thijs Laarhoven
 - Damien Stehlé
 
 If you would like to attend, please send an e-mail to [Elena Kirshanova](http://perso.ens-lyon.fr/elena.kirshanova/) or [Gottfried Herold](http://www.cits.rub.de/personen/herold.html) for coding days or lattice-meeting (or both).
