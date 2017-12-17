@@ -39,7 +39,7 @@ This time, we will focus on putting together all known improvements for sieving.
 ### Thu. 21.12 (morning) 
    * Wrap-up
 
-### Thu.21.12 (afternoon)-Fri.2.1
+### Thu.21.12 (afternoon)-Fri.22.12
     * Lattice-meeting: http://perso.ens-lyon.fr/damien.stehle/LATTICE_MEETINGS.html
 
 ## Attendees
