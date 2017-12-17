@@ -4,8 +4,10 @@
 - December 21 - 22 (Thursday afternoon - Friday): [lattice-meeting](http://perso.ens-lyon.fr/damien.stehle/LATTICE_MEETINGS.html)
 
 ## Location
+Salle du Conseil du LIP (3rd floor)
+ENS de Lyon, Monod campus, main building
 
-ÉNS Lyon, France
+46 Allée d'Italie, 69007 Lyon
 
 ## Format
 
@@ -27,7 +29,18 @@ This time, we will focus on putting together all known improvements for sieving.
 
 ## Programme
 
-TBA
+Mon. 18.12
+9:30   Arrival,  self-introduction of participants
+10:00  Gottfried will give a presentation on the general structure of sieving, main classes and their interfaces, etc.
+11:00  Elena will present main sieving routines and give a todo list
+11:30  Lunch
+12:30-\infty   Distribute the tasks, start programming
+
+Thu. 21.12 (morning) 
+   Wrap-up
+
+Thu.21.12 (afternoon)-Fri.2.12
+    Lattice-meeting: http://perso.ens-lyon.fr/damien.stehle/LATTICE_MEETINGS.html
 
 ## Attendees
 - Mohamed Sabt
