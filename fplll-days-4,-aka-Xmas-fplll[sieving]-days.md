@@ -31,8 +31,9 @@ This time, we will focus on putting together all known improvements for sieving.
 
 ### Mon. 18.12
 * 9:30   Arrival,  self-introduction of participants
-* 10:00  Gottfried will give a presentation on the general structure of sieving, main classes and their interfaces, etc.
-* 11:00  Elena will present main sieving routines and give a todo list
+* 10:00  Gottfried will give a presentation on the general structure of sieving, main classes and their interfaces, etc. Slide are here:
+ <https://github.com/fplll/experimental_sieve/blob/ktuplenew/fplll/newsieve/SieveingFPLLL.pdf>
+* 11:00  Elena will present main sieving routines and give a todo list. Slide are here: <https://github.com/fplll/experimental_sieve/blob/ktuplenew/fplll/newsieve/Talk.pdf>
 * 11:30  Lunch
 * 12:30-\infty   Distribute the tasks, start programming
 
