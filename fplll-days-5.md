@@ -33,6 +33,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - integration of G6K (?)
 - multi-machine parallelism (MPI, ZeroMQ)
 - bugfixes
+- documentation :)
 
 # Attendees
 
@@ -40,6 +41,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 - Martin Albrecht
 - Léo Ducas
+- Joe Rowell
 
 # Organisers
 
