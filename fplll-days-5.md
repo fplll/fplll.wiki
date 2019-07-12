@@ -42,6 +42,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Martin Albrecht
 - Léo Ducas
 - Joe Rowell
+- Fernando Virdia
 
 # Organisers
 
