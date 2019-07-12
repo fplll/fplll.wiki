@@ -1,0 +1,47 @@
+# Dates
+
+Monday, 28 October 2019 to Friday, 1 November 2019 
+
+# Venue
+
+Royal Holloway, University of London
+
+- Monday, 28 October: CDT Room
+- Tuessday, 29 October: CDT Room
+- Wednesday, 30 October: CDT Room
+- Thursday, 31 October, CDT Room
+- Friday, 1 November: TBD
+
+Note that Egham != London.
+
+# Format
+ 
+The idea of fplll days is inspired by and will roughly follow the format of [Sage Days](https://wiki.sagemath.org/Workshops) which are semi-regularly organised by the [SageMath](http://sagemath.org) community. The idea is simply to get a bunch of motivated developers in a room to work on code. Judging from experience in the SageMath community, lots of interesting projects get started and completed.
+
+We might organise one talk per coding day, to give people a reason to gather at a given time of the day, but the focus would be very much on working on software for dealing with lattices together. Note that you don't have to work on fplll during "fplll days", we want to encouragework on any open-source project around lattice reduction etc.
+
+# Accommodation
+
+- [The Hub](https://www.venue.royalholloway.ac.uk/modern-accommodation/the-hub-accommodation/) on Campus
+- [Travelodge](https://www.travelodge.co.uk/hotels/588/Egham-hotel) in Egham town centre
+
+# Potential projects 
+
+**(add your project ideas here)**
+
+- understand performance gap between fplll enum and p3enum, and import improvements
+- integration of G6K (?)
+- multi-machine parallelism (MPI, ZeroMQ)
+- bugfixes
+
+# Attendees
+
+**(if you'd like to attend, please send Martin an e-mail or add yourself below)**
+
+- Martin Albrecht
+- Léo Ducas
+
+# Organisers
+
+- Léo Ducas
+- Martin Albrecht
