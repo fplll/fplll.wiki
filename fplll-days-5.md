@@ -43,6 +43,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Léo Ducas
 - Joe Rowell
 - Fernando Virdia
+- Michael Walter
 
 # Organisers
 
