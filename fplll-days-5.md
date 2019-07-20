@@ -45,6 +45,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Joe Rowell
 - Fernando Virdia
 - Michael Walter
+- Jiabo Wang
 
 # Organisers
 
