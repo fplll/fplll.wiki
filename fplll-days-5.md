@@ -40,6 +40,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 **(if you'd like to attend, please send Martin an e-mail or add yourself below)**
 
 - Martin Albrecht
+- Paulo Branco Da Silva
 - Léo Ducas
 - Cong Ling
 - Joe Rowell
