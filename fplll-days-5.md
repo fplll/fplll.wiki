@@ -29,7 +29,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 **(add your project ideas here)**
 
-- understand performance gap between fplll enum and p3enum, and import improvements
+- understand performance gap between fplll enum and p3enum
 - integration of G6K (?)
 - multi-machine parallelism (MPI, ZeroMQ)
 - bugfixes
