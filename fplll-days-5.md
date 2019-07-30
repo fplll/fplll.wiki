@@ -43,6 +43,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Paulo Branco Da Silva
 - Léo Ducas
 - Cong Ling
+- Marios Mavropoulos Papoudas
 - Joe Rowell
 - Fernando Virdia
 - Michael Walter
