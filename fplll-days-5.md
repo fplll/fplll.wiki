@@ -42,6 +42,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Martin Albrecht
 - Paulo Branco Da Silva
 - Léo Ducas
+- Laurent Grémy
 - Cong Ling
 - Marios Mavropoulos Papoudas
 - Joe Rowell
