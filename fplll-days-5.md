@@ -6,11 +6,11 @@ Monday, 28 October 2019 to Friday, 1 November 2019
 
 Royal Holloway, University of London
 
-- Monday, 28 October: CDT Room
-- Tuessday, 29 October: CDT Room
-- Wednesday, 30 October: CDT Room
-- Thursday, 31 October, CDT Room
-- Friday, 1 November: TBD
+- Monday, 28 October: CDT Room, Bedford Building
+- Tuessday, 29 October: CDT Room, Bedford Building
+- Wednesday, 30 October: CDT Room, Bedford Building
+- Thursday, 31 October, CDT Room, Bedford Building
+- Friday, 1 November: FOUNDERS-E139
 
 Note that Egham != London.
 
