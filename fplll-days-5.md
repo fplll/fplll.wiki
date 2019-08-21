@@ -41,12 +41,14 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 - Martin Albrecht
 - Paulo Branco Da Silva
+- Koen de Boer
 - Léo Ducas
 - Laurent Grémy
 - Jianwei Li
 - Cong Ling
 - Marios Mavropoulos Papoudas
 - Joe Rowell
+- Wessel van Woerden
 - Fernando Virdia
 - Michael Walter
 - Jiabo Wang
