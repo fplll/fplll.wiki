@@ -34,6 +34,11 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - multi-machine parallelism (MPI, ZeroMQ)
 - bugfixes
 - documentation :)
+- CVP(P) algorithms
+  - Fix/update the current enumeration-based CVP implementation
+  - Implement a direct, sieving-based CVP algorithm
+  - Implement a sieving-based CVPP algorithm (approximate Voronoi cells + randomized iterative slicer)
+  - Variants for approximate-CVP, BDD, etc.
 
 # Attendees
 
@@ -42,8 +47,10 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Martin Albrecht
 - Paulo Branco Da Silva
 - Koen de Boer
+- Emmanouil Doulgerakis
 - Léo Ducas
 - Laurent Grémy
+- Thijs Laarhoven
 - Jianwei Li
 - Cong Ling
 - Marios Mavropoulos Papoudas
