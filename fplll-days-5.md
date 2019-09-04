@@ -54,6 +54,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Jianwei Li
 - Cong Ling
 - Marios Mavropoulos Papoudas
+- Rachel Player
 - Joe Rowell
 - Wessel van Woerden
 - Fernando Virdia
