@@ -41,7 +41,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
   - Implement a direct, sieving-based CVP algorithm
   - Implement a sieving-based CVPP algorithm (approximate Voronoi cells + randomized iterative slicer)
   - Variants for approximate-CVP, BDD, etc.
-
+ - Julia interface for FPLLL
 
 # Attendees
 
@@ -57,6 +57,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Jianwei Li
 - Cong Ling
 - Marios Mavropoulos Papoudas
+- Christian Peel
 - Rachel Player
 - Christian Porter
 - Joe Rowell
