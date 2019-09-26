@@ -12,6 +12,13 @@ Royal Holloway, University of London
 - Thursday, 31 October, CDT Room, Bedford Building
 - Friday, 1 November: FOUNDERS-E139
 
+We also got an adjacent room (PC Teaching Lab 02 0-05) booked for:
+- Monday - 2pm-5pm
+- Tuesday 9am-3pm
+- Wednesday 10am-5pm
+- Thursday all day
+- Friday all day
+
 Note that Egham != London.
 
 # Format
