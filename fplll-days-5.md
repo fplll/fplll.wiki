@@ -49,6 +49,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
   - Implement a sieving-based CVPP algorithm (approximate Voronoi cells + randomized iterative slicer)
   - Variants for approximate-CVP, BDD, etc.
  - Julia interface for FPLLL
+ - External Evaluator for enumeration that may impose additional conditions on the candidate solution
 
 # Attendees
 
