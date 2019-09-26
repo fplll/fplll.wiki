@@ -53,6 +53,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Emmanouil Doulgerakis
 - Léo Ducas
 - Laurent Grémy
+- David Joseph
 - Thijs Laarhoven
 - Jianwei Li
 - Cong Ling
