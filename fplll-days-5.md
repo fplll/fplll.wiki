@@ -68,6 +68,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Cong Ling
 - Marios Mavropoulos Papoudas
 - Christian Peel
+- Maxime Plancon 
 - Rachel Player
 - Christian Porter
 - Joe Rowell
