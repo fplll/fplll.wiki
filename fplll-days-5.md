@@ -73,6 +73,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Maxime Plancon 
 - Rachel Player
 - Christian Porter
+- Eamonn Postlethwaite
 - Joe Rowell
 - Wessel van Woerden
 - Fernando Virdia
