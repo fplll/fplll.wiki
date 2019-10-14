@@ -23,6 +23,8 @@ Note that Egham != London.
 
 # Format
  
+**Let's meet at 10am on Monday to discuss the schedule for the week.**
+
 The idea of fplll days is inspired by and will roughly follow the format of [Sage Days](https://wiki.sagemath.org/Workshops) which are semi-regularly organised by the [SageMath](http://sagemath.org) community. The idea is simply to get a bunch of motivated developers in a room to work on code. Judging from experience in the SageMath community, lots of interesting projects get started and completed.
 
 We might organise one talk per coding day, to give people a reason to gather at a given time of the day, but the focus would be very much on working on software for dealing with lattices together. Note that you don't have to work on fplll during "fplll days", we want to encourage work on any open-source project around lattice reduction etc.
