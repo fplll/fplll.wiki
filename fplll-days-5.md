@@ -75,6 +75,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Christian Porter
 - Eamonn Postlethwaite
 - Joe Rowell
+- Marc Stevens
 - Wessel van Woerden
 - Fernando Virdia
 - Michael Walter
