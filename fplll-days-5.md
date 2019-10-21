@@ -52,6 +52,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
   - Variants for approximate-CVP, BDD, etc.
  - Julia interface for FPLLL
  - External Evaluator for enumeration that may impose additional conditions on the candidate solution
+ - Progressive BKZ implementation (please remove if fplll already has this!)
 
 # Attendees
 
