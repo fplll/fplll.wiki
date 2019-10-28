@@ -86,3 +86,24 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 - Léo Ducas
 - Martin Albrecht
+
+# Places to eat/drink
+[Egham is at the bottom of the hill, Englefield Green at the top, google maps links omitted for aesthetics] 
+
+Restaurants
+
+- Acquolina (Italian – Egham)
+- Villa Rosa (Italian – Egham)
+- Caspari (Italian – Englefield Green)
+- Megna (Tandoori Indian – Englefield Green)
+
+Pubs
+
+- Happy Man (Pub, food until ~8pm – Englefield Green)
+- Barley Mow (``Gastro'' Pub – Englefield Green)
+- The Foresters (Pub + Thai food – Egham)
+
+Other 
+
+- Bar 163 (cosy eatery – Egham)
+- Many takeaways (Egham)
