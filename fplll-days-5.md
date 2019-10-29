@@ -58,13 +58,13 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 # Tickets
 
-- [fplll#350][https://github.com/fplll/fplll/issues/350] easy
-- [fplll#373][https://github.com/fplll/fplll/issues/373] 
-- [fplll#274][https://github.com/fplll/fplll/issues/274]
-- [fplll#253][https://github.com/fplll/fplll/issues/253] and [fplll#271][https://github.com/fplll/fplll/issues/271] both already exist in FPyLLL, so only need to be ported to C++.
-- [fplll#244][https://github.com/fplll/fplll/issues/244] easy
-- [fplll#323][https://github.com/fplll/fplll/issues/323] type conversion, precision stuff
-- [fpylll#117][https://github.com/fplll/fpylll/issues/117] @malb
+- [fplll#350](https://github.com/fplll/fplll/issues/350) easy
+- [fplll#373](https://github.com/fplll/fplll/issues/373) 
+- [fplll#274](https://github.com/fplll/fplll/issues/274)
+- [fplll#253](https://github.com/fplll/fplll/issues/253) and [fplll#271](https://github.com/fplll/fplll/issues/271) both already exist in FPyLLL, so only need to be ported to C++.
+- [fplll#244](https://github.com/fplll/fplll/issues/244) easy
+- [fplll#323](https://github.com/fplll/fplll/issues/323) type conversion, precision stuff
+- [fpylll#117](https://github.com/fplll/fpylll/issues/117) @malb
 
 # Attendees
 
@@ -102,20 +102,20 @@ We might organise one talk per coding day, to give people a reason to gather at 
 # Places to eat/drink
 [Egham is at the bottom of the hill, Englefield Green at the top, google maps links omitted for aesthetics] 
 
-Restaurants
+## Restaurants
 
 - Acquolina (Italian – Egham)
 - Villa Rosa (Italian – Egham)
 - Caspari (Italian – Englefield Green)
 - Megna (Tandoori Indian – Englefield Green)
 
-Pubs
+## Pubs
 
 - Happy Man (Pub, food until ~8pm – Englefield Green)
 - Barley Mow (``Gastro'' Pub – Englefield Green)
 - The Foresters (Pub + Thai food – Egham)
 
-Other 
+## Other 
 
 - Bar 163 (cosy eatery – Egham)
 - Many takeaways (Egham)
