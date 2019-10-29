@@ -58,13 +58,13 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 # Tickets
 
-- [https://github.com/fplll/fplll/issues/350](fplll#350) easy
-- [https://github.com/fplll/fplll/issues/373](fplll#373) 
-- [https://github.com/fplll/fplll/issues/274](fplll#274)
-- [https://github.com/fplll/fplll/issues/253](fplll#253) and [https://github.com/fplll/fplll/issues/271](fplll#271) both already exist in FPyLLL, so only need to be ported to C++.
-- [https://github.com/fplll/fplll/issues/244](fplll#244) easy
-- [https://github.com/fplll/fplll/issues/323](fplll#323) type conversion, precision stuff
-- [https://github.com/fplll/fpylll/issues/117](fpylll#117) @malb
+- [fplll#350][https://github.com/fplll/fplll/issues/350] easy
+- [fplll#373][https://github.com/fplll/fplll/issues/373] 
+- [fplll#274][https://github.com/fplll/fplll/issues/274]
+- [fplll#253][https://github.com/fplll/fplll/issues/253] and [fplll#271][https://github.com/fplll/fplll/issues/271] both already exist in FPyLLL, so only need to be ported to C++.
+- [fplll#244][https://github.com/fplll/fplll/issues/244] easy
+- [fplll#323][https://github.com/fplll/fplll/issues/323] type conversion, precision stuff
+- [fpylll#117][https://github.com/fplll/fpylll/issues/117] @malb
 
 # Attendees
 
