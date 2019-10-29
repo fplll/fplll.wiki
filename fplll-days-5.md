@@ -54,6 +54,18 @@ We might organise one talk per coding day, to give people a reason to gather at 
  - External Evaluator for enumeration that may impose additional conditions on the candidate solution
  - Progressive BKZ implementation (please remove if fplll already has this!)
 
+# Projects being worked on
+
+# Tickets
+
+- [https://github.com/fplll/fplll/issues/350](fplll#350) easy
+- [https://github.com/fplll/fplll/issues/373](fplll#373) 
+- [https://github.com/fplll/fplll/issues/274](fplll#274)
+- [https://github.com/fplll/fplll/issues/253](fplll#253) and [https://github.com/fplll/fplll/issues/271](fplll#271) both already exist in FPyLLL, so only need to be ported to C++.
+- [https://github.com/fplll/fplll/issues/244](fplll#244) easy
+- [https://github.com/fplll/fplll/issues/323](fplll#323) type conversion, precision stuff
+- [https://github.com/fplll/fpylll/issues/117](fpylll#117) @malb
+
 # Attendees
 
 **(if you'd like to attend, please send Martin an e-mail or add yourself below)**
