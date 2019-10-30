@@ -36,25 +36,22 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 # Potential projects 
 
-**(add your project ideas here)**
-
-- multicore fplll: integrate [fplll-extenum](https://github.com/cr-marcstevens/fplll-extenum) and provide strategies for multiple cores.
-- integration of G6K (?)
-- multi-machine parallelism (MPI, ZeroMQ)
-- bugfixes
-- documentation :)
+- ~~Multicore enumeration: integrate [fplll-extenum](https://github.com/cr-marcstevens/fplll-extenum) and provide strategies for multiple cores.~~ https://github.com/fplll/fplll/pull/376
+- Multi-machine parallelism (MPI, ZeroMQ)
+- Bugfixes
+- Documentation
 - Merge or close pending PR
-- Consider Using Cheap Gradient (aka Reverse Mode of Differentiation) for the pruner
+- Cheap gradient (aka Reverse Mode of Differentiation) for the pruner
+- Dual sieving
+- ~~Gram-Enumeration & Gram-BKZ~~ https://github.com/fplll/fplll/pull/378
 - CVP(P) algorithms
   - Fix/update the current enumeration-based CVP implementation
   - Implement a direct, sieving-based CVP algorithm
   - Implement a sieving-based CVPP algorithm (approximate Voronoi cells + randomized iterative slicer)
   - Variants for approximate-CVP, BDD, etc.
  - Julia interface for FPLLL
- - External Evaluator for enumeration that may impose additional conditions on the candidate solution
+ - ~~External Evaluator for enumeration that may impose additional conditions on the candidate solution~~ https://github.com/fplll/fplll/pull/380
  - Progressive BKZ implementation (please remove if fplll already has this!)
-
-# Projects being worked on
 
 # Tickets
 
