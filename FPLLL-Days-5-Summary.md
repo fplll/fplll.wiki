@@ -9,11 +9,11 @@ The fifth edition of the FPLLL days was held last week (Oct 28th - Nov 1st) at R
 It is suspected that for certain problems (e.g. LWE), reducing the dual lattice rather than the primal lattice can be advantageous. Indeed, while the typical analysis treat the profile of log-Gram-Schmidt norm as a straight line (Geometric Series Assumption), it is in fact known to have a small concavity [YD17, BDW18]. By switching to the dual we can turn it into convexity. Yet the potential gain remains to be studied both in theory and in practice. 
 
 The goal of this project was to enable this research direction within the current fastest lattice reduction library, namely the Generalized Sieve Kernel [ADPS18]. This was already realized a few years ago for the FPLLL enumeration algorithm, by working on the dual in an implicit manner. It turned out that this approach would be rather painful to implement in G6K. Instead we still avoid the computation of the full dual basis by only computing the dual on the current considered block, directly on the Gram-Schmidt decomposition. By doing so, we committed what is considered a cardinal sin in numerical linear algebra, namely explicitly inverting a triangular system. This will certainly backfire in largish dimension, trigger numerical stability issues down the road … but we were still happy with this plot.
-![Primal vs Dual HKZ reduction, Dim 60](https://pasteboard.co/IExYZ4n.png)
+
+![Primal vs Dual HKZ reduction, Dim 60](blob:https://pasteboard.co/fa51ccf0-ed36-4afb-b411-e87a52b9a363)
 
 *[YD18] Second Order Statistical Behavior of LLL and BKZ, Yang Yu, Léo Ducas, (SAC 2017)
-*[BDW18] Measuring, simulating and exploiting the head concavity phenomenon in BKZ,
-Shi Bai and Damien Stehlé and Weiqiang Wen (Asiacrypt 2018)
+*[BDW18] Measuring, simulating and exploiting the head concavity phenomenon in BKZ, Shi Bai and Damien Stehlé and Weiqiang Wen (Asiacrypt 2018)
 *[ADPS18] The General Sieve Kernel and New Records in Lattice Reduction, Martin R. Albrecht and Léo Ducas and Gottfried Herold and Elena Kirshanova and Eamonn W. Postlethwaite and Marc Stevens (Eurocrypt 2019)
 ## Gram-BKZ (Koen & Wessel)
 
