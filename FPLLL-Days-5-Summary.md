@@ -20,7 +20,10 @@ The goal of this project was to enable this research direction within the curren
 
 ## Gram-BKZ (Koen & Wessel)
 In the current version of fplll, SVP and BKZ and LLL-reduction can be applied on lattices represented by a Gram matrix alone. Also, these modules (SVP,BKZ,LLL) now accept a more general GramSchmidt-object [`MatGSOInterface`], making way for implementing a more numerically stable GramSchmidt orthogonalization using Givens rotations.
+
 ## Implement an interative slicer out of G6K (Wessel, Emmanuel & Eamonn Postlethwaite)
+
+Eamonn: I spent some time trying to make small optimisations to the iterative slicer as provided by Wessel. Currently I am trying to ensure consistency wrt the other CVP solvers in FP(y)LLL and bughunting. 
 
 ## Tutorial (Maxime, Marius & Erin Hales)
 
