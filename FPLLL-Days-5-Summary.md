@@ -25,13 +25,12 @@ Also, these modules (SVP,BKZ,LLL) now accept a more general Gram-Schmidt-object 
 
 - [Woe18] _Perfect Quadratic forms: an Upper Bound and Challenges in Enumeration_, Wessel van Woerden, Master Thesis: https://www.universiteitleiden.nl/binaries/content/assets/science/mi/scripties/master/2017-2018/msc-scriptie-wpj-van-woerden.pdf
 - [Sch09]  _Computational geometry of positive definite quadratic forms: polyhedral reduction theories, algorithms, and applications_, Achille Schürmann, American Mathematical Society,2009.
-## Tutorial (Maxime, Marius & Erin Hales)
 
 ## Implement an interative slicer out of G6K (Wessel van Woerden, Emmanuel Doulgerakis & Eamonn Postlethwaite)
 
 Eamonn: I spent some time trying to make small optimisations to the iterative slicer as provided by Wessel. Currently I am trying to ensure consistency wrt the other CVP solvers in FP(y)LLL and bughunting. 
 
-## Tutorial (Maxime, Marius & Erin Hales)
+## Tutorial (Maxime Plancon & Marios Mavropoulos Papoudas)
 
 - C++ tutorial : 
 Autonomous scripts showing how to perform basic operations, such as basis generation methods, LLL reduction and BKZ reduction. Commentary on the use of the flags of each method is provided. In the future, tutorials will include HKZ reduction, slide reduction, SVP and CVP.
@@ -66,7 +65,8 @@ A.multiply_left(sol)[0] == 2
 
 Such constraints can be useful to impose e.g. sparsity or ℓ_∞ norm constraints. It may also be used to implement Minkowski reduction.
 
-## Complex-LLL (David Joseph, Christian Porter, Fernando Virdia)
+## Complex-LLL (David Joseph, Christian Porter & Fernando Virdia)
+
 Starting from previous literature [GLM06](https://arxiv.org/abs/cs/0607078), we worked towards having a Sagemath implementation of LLL over the Gaussian and the Eisenstein integers. We produced an implementation from scratch, and one by porting pre-existing Matlab scripts. Results so far are only partial, since implementations disagree on some specific examples, but the aim is to have them converge into a single correct code base, to use as starting point for larger scale experiments looking at the behaviour of Complex-LLL with regards to output quality bases for equivalent lattices.
 
 ## L2 in Julia (Chris Peel)
