@@ -18,8 +18,6 @@ The goal of this project was to enable this research direction within the curren
 - [BDW18] _Measuring, simulating and exploiting the head concavity phenomenon in BKZ_, Shi Bai and Damien Stehlé and Weiqiang Wen (Asiacrypt 2018)
 - [ADPS18] _The General Sieve Kernel and New Records in Lattice Reduction_, Martin R. Albrecht and Léo Ducas and Gottfried Herold and Elena Kirshanova and Eamonn W. Postlethwaite and Marc Stevens (Eurocrypt 2019)
 
-## Gram-BKZ (Koen & Wessel)
-
 ## Gram-BKZ (Koen de Boer & Wessel van Woerden)
 In the current version of fplll, SVP and BKZ and LLL-reduction can be applied on lattices represented by a Gram matrix alone. Indeed, some lattices are better represented as quadratic forms, and writing them with a lattice basis would naively involve irrational numbers. This generalization may find application to reduce lattices arising as ideals in CM number fields, or in the study of dense lattice packing and perfect forms~[Woe18,Sch09].
 
