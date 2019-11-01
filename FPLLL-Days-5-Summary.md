@@ -25,6 +25,7 @@ The goal of this project was to enable this research direction within the curren
 ## Tutorial (Maxime, Marius & Erin Hales)
 
 - C++ tutorial : 
+Autonomous scripts showing how to perform basic operations, such as basis generation methods, LLL reduction and BKZ reduction. Commentary on the use of the flags of each method is provided. In the future, tutorials will include HKZ reduction, slide reduction, SVP and CVP.
 
 - Python tutorial : 
 Reworked the existing python tutorial : reorganisation into sections, adding new examples of functions, displaying latex (the latex expressions are not directly displayed on github, do not know why)
