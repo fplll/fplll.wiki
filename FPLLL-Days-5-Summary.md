@@ -19,7 +19,7 @@ The goal of this project was to enable this research direction within the curren
 - [ADPS18] _The General Sieve Kernel and New Records in Lattice Reduction_, Martin R. Albrecht and Léo Ducas and Gottfried Herold and Elena Kirshanova and Eamonn W. Postlethwaite and Marc Stevens (Eurocrypt 2019)
 
 ## Gram-BKZ (Koen & Wessel)
-
+In the current version of fplll, SVP and BKZ and LLL-reduction can be applied on lattices represented by a Gram matrix alone. Also, these modules (SVP,BKZ,LLL) now accept a more general GramSchmidt-object [`MatGSOInterface`], making way for implementing a more numerically stable GramSchmidt orthogonalization using Givens rotations.
 ## Implement an interative slicer out of G6K (Wessel, Emmanuel & Eamonn Postlethwaite)
 
 ## Tutorial (Maxime, Marius & Erin Hales)
