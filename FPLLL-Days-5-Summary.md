@@ -19,9 +19,17 @@ The goal of this project was to enable this research direction within the curren
 - [ADPS18] _The General Sieve Kernel and New Records in Lattice Reduction_, Martin R. Albrecht and Léo Ducas and Gottfried Herold and Elena Kirshanova and Eamonn W. Postlethwaite and Marc Stevens (Eurocrypt 2019)
 
 ## Gram-BKZ (Koen & Wessel)
-In the current version of fplll, SVP and BKZ and LLL-reduction can be applied on lattices represented by a Gram matrix alone. Also, these modules (SVP,BKZ,LLL) now accept a more general GramSchmidt-object [`MatGSOInterface`], making way for implementing a more numerically stable GramSchmidt orthogonalization using Givens rotations.
 
-## Implement an interative slicer out of G6K (Wessel, Emmanuel & Eamonn Postlethwaite)
+## Gram-BKZ (Koen de Boer & Wessel van Woerden)
+In the current version of fplll, SVP and BKZ and LLL-reduction can be applied on lattices represented by a Gram matrix alone. Indeed, some lattices are better represented as quadratic forms, and writing them with a lattice basis would naively involve irrational numbers. This generalization may find application to reduce lattices arising as ideals in CM number fields, or in the study of dense lattice packing and perfect forms~[Woe18,Sch09].
+
+Also, these modules (SVP,BKZ,LLL) now accept a more general Gram-Schmidt-object [`MatGSOInterface`], making way for implementing a more numerically stable GramSchmidt orthogonalization using Givens rotations.
+
+- [Woe18] _Perfect Quadratic forms: an Upper Bound and Challenges in Enumeration_, Wessel van Woerden, Master Thesis: https://www.universiteitleiden.nl/binaries/content/assets/science/mi/scripties/master/2017-2018/msc-scriptie-wpj-van-woerden.pdf
+- [Sch09]  _Computational geometry of positive definite quadratic forms: polyhedral reduction theories, algorithms, and applications_, Achille Schürmann, American Mathematical Society,2009.
+## Tutorial (Maxime, Marius & Erin Hales)
+
+## Implement an interative slicer out of G6K (Wessel van Woerden, Emmanuel Doulgerakis & Eamonn Postlethwaite)
 
 Eamonn: I spent some time trying to make small optimisations to the iterative slicer as provided by Wessel. Currently I am trying to ensure consistency wrt the other CVP solvers in FP(y)LLL and bughunting. 
 
