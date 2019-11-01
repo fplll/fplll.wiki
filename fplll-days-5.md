@@ -42,7 +42,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 - Documentation
 - Merge or close pending PR
 - Cheap gradient (aka Reverse Mode of Differentiation) for the pruner
-- Dual sieving
+- ~~Dual sieving~~ https://github.com/fplll/g6k/pull/20
 - ~~Gram-Enumeration & Gram-BKZ~~ https://github.com/fplll/fplll/pull/378
 - CVP(P) algorithms
   - Fix/update the current enumeration-based CVP implementation
