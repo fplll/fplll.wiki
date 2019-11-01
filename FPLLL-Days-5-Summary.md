@@ -15,30 +15,42 @@ The goal of this project was to enable this research direction within the curren
 - [YD18] _Second Order Statistical Behavior of LLL and BKZ_, Yang Yu, Léo Ducas, (SAC 2017)
 - [BDW18] _Measuring, simulating and exploiting the head concavity phenomenon in BKZ_, Shi Bai and Damien Stehlé and Weiqiang Wen (Asiacrypt 2018)
 - [ADPS18] _The General Sieve Kernel and New Records in Lattice Reduction_, Martin R. Albrecht and Léo Ducas and Gottfried Herold and Elena Kirshanova and Eamonn W. Postlethwaite and Marc Stevens (Eurocrypt 2019)
+
 ## Gram-BKZ (Koen & Wessel)
 
-## Implement an interative slicer out of G6K (Wessel & Emmanuel & Eamonn)
+## Implement an interative slicer out of G6K (Wessel, Emmanuel & Eamonn Postlethwaite)
 
-Maxime & Marius & Aaron:
-Write a tutotial for using FPLLL
+## Tutorial (Maxime, Marius & Erin Hales)
 
-Rachel & Martin:
-LWE estimator documentation and
+## Multithreaded Enumeration (Marc Stevens)
 
-Martin:
-Closing tickets,
+## Constrained Enumeration (Martin Albrecht)
 
-Marc:
-- Integrating multithreaded enumeration in FPLLL
-- create easy installation script for FPyLLL
+FP(Y)LLL now supports imposing arbitrary constraints on solutions found using enumeration. For example, the code below insists that the first coordinate of the solution is two. 
 
-Martin:
-- Compute new strategies for multi-threaded SVP
+```#!python
+FPLLL.set_random_seed(0x1337)
+A = LLL.reduction(IntegerMatrix.random(100, "qary", k=50, q=7681))
+M = GSO.Mat(A)
+M.update_gso()
 
-:
-- Distributed enumeration
-- Distributed sieve and bucketing
+def callback(new_sol_coord):
+    if A.multiply_left(new_sol_coord)[0] == 2:
+        return True
+    else:
+        return False
 
-David & Cong:
-- Implementing Minkowski reduction (higl level: sage)
-- LLL over Principal QINF from Matlab to sage
+enum_obj = Enumeration(M, callbackf=callback)
+solutions = enum_obj.enumerate(0, d, 0.99*M.get_r(0, 0), 0)
+max_dist, sol = solutions[0]
+
+A.multiply_left(sol)[0] == 2
+```
+
+Such constraints can be useful to impose e.g. sparsity or ℓ_∞ norm constraints. It may also be used to implement Minkowski reduction.
+
+## Complex-LLL (David, Fernando Virdia)
+
+## General maintenance work (Martin Albrecht)
+
+In addition to developing new features, FPLLL days also serve general maintenance tasks. Overall, 12 support tickets were resolved for FPLLL and 15 pull requests merged (this includes the feature PRs mentioned above). For FPYLLL, four PRs were merged.
