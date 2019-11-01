@@ -116,3 +116,7 @@ We might organise one talk per coding day, to give people a reason to gather at 
 
 - Bar 163 (cosy eatery – Egham)
 - Many takeaways (Egham)
+
+# Transportation
+
+For booking taxis to Heathrow see https://www.geminicars.co.uk/ book it for "in front of the Union Shop".
