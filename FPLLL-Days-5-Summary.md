@@ -12,7 +12,7 @@ The goal of this project was to enable this research direction within the curren
 ```bash
 ./hkz.py 60 --profile show --dual-mode True False --challenge-seed 0~20 --workers 4
 ```
-![Average profile (20 lattices) of Primal vs Dual HKZ reduced bases](https://ibin.co/50KPms97jPJC.png)
+![Average profile (20 lattices) of Primal vs Dual HKZ reduced bases](https://ibin.co/50PnO4Ktzlps.png)
 
 - [YD18] _Second Order Statistical Behavior of LLL and BKZ_, Yang Yu, Léo Ducas, (SAC 2017)
 - [BDW18] _Measuring, simulating and exploiting the head concavity phenomenon in BKZ_, Shi Bai and Damien Stehlé and Weiqiang Wen (Asiacrypt 2018)
