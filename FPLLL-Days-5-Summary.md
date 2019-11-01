@@ -49,7 +49,8 @@ A.multiply_left(sol)[0] == 2
 
 Such constraints can be useful to impose e.g. sparsity or ℓ_∞ norm constraints. It may also be used to implement Minkowski reduction.
 
-## Complex-LLL (David, Fernando Virdia)
+## Complex-LLL (David Joseph, Christian Porter, Fernando Virdia)
+Starting from previous literature [GLM06](https://arxiv.org/abs/cs/0607078), we worked towards having a Sagemath implementation of LLL over the Gaussian and the Eisenstein integers. We produced an implementation from scratch, and one by porting pre-existing Matlab scripts. Results so far are only partial, since implementations disagree on some specific examples, but the aim is to have them converge into a single correct code base, to use as starting point for larger scale experiments looking at the behaviour of Complex-LLL with regards to output quality bases for equivalent lattices.
 
 ## General maintenance work (Martin Albrecht)
 
