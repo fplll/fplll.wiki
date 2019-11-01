@@ -28,7 +28,7 @@ The goal of this project was to enable this research direction within the curren
 
 FP(Y)LLL now supports imposing arbitrary constraints on solutions found using enumeration. For example, the code below insists that the first coordinate of the solution is two. 
 
-```#!python
+```python
 FPLLL.set_random_seed(0x1337)
 A = LLL.reduction(IntegerMatrix.random(100, "qary", k=50, q=7681))
 M = GSO.Mat(A)
