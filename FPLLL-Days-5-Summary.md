@@ -22,6 +22,11 @@ The goal of this project was to enable this research direction within the curren
 
 ## Tutorial (Maxime, Marius & Erin Hales)
 
+- C++ tutorial : 
+
+- Python tutorial : 
+Reworked the existing python tutorial : reorganisation into sections, adding new examples of functions, displaying latex (the latex expressions are not directly displayed on github, do not know why)
+
 ## Multithreaded Enumeration (Marc Stevens)
 
 ## Constrained Enumeration (Martin Albrecht)
