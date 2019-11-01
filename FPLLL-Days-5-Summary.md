@@ -60,6 +60,10 @@ Such constraints can be useful to impose e.g. sparsity or ℓ_∞ norm constrai
 ## Complex-LLL (David Joseph, Christian Porter, Fernando Virdia)
 Starting from previous literature [GLM06](https://arxiv.org/abs/cs/0607078), we worked towards having a Sagemath implementation of LLL over the Gaussian and the Eisenstein integers. We produced an implementation from scratch, and one by porting pre-existing Matlab scripts. Results so far are only partial, since implementations disagree on some specific examples, but the aim is to have them converge into a single correct code base, to use as starting point for larger scale experiments looking at the behaviour of Complex-LLL with regards to output quality bases for equivalent lattices.
 
+## Distributed SVP solving (Joe Rowell)
+
+Building on previous work such as (https://link.springer.com/chapter/10.1007/978-3-642-15291-7_21), the goal was to build a strong, scalable, open-source implementation of SVP solving. Most of this work was based on theoretical explorations workload distribution amongst nodes - some ideas include the bucketing algorithm from (https://eprint.iacr.org/2015/1128.pdf), work stealing and RDMA. This work remains incomplete, but developments are expected in the near future.
+
 ## General maintenance work (Martin Albrecht)
 
 In addition to developing new features, FPLLL days also serve general maintenance tasks. Overall, 12 support tickets were resolved for FPLLL and 15 pull requests merged (this includes the feature PRs mentioned above). For FPYLLL, four PRs were merged.
