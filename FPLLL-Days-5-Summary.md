@@ -38,7 +38,16 @@ Autonomous scripts showing how to perform basic operations, such as basis genera
 - Python tutorial : 
 Reworked the existing python tutorial : reorganisation into sections, adding new examples of functions, displaying latex (the latex expressions are not directly displayed on github, do not know why)
 
-## Multithreaded Enumeration (Marc Stevens)
+## Threadpool & Multithreaded Enumeration (Marc Stevens)
+
+There seem to be repeated efforts to 'beat' single-core FPLLL enumeration with new parallel enumeration implementations. However, FPLLL supports external enumeration libraries, once added to support the parallel enumeration library https://github.com/cr-marcstevens/fplll-extenum.
+Earlier, instead of integrating it, we ported only other code techniques to FPLLL and added support for external enumeration.
+This time, we embedded fplll-extenum as an optional feature as fplll/enum-parallel and, if enabled, sets it as the default using the external enumeration API.
+We also moved its C++11 threadpool implementation to FPLLL's core, making it available for all FPLLL subsystems.
+As fplll/enum-parallel is fully templated and inlined, compilation times will increase significantly.
+Hence, configure allows setting an upper limit on the compiled enumeration dimensions.
+
+Additionally, work was started on a simpler parallel enumeration inside FPLLL making effective use of all available API's: threadpool, single core enumeration with and without subtree, and evaluators. The code does not seem to be working fully correctly yet.
 
 ## Constrained Enumeration (Martin Albrecht)
 
@@ -77,6 +86,6 @@ Implemented an [L2](http://perso.ens-lyon.fr/damien.stehle/downloads/fpLLL_journ
 
 Building on previous work such as (https://link.springer.com/chapter/10.1007/978-3-642-15291-7_21), the goal was to build a strong, scalable, open-source implementation of SVP solving. Most of this work was based on theoretical explorations workload distribution amongst nodes - some ideas include the bucketing algorithm from (https://eprint.iacr.org/2015/1128.pdf), work stealing and RDMA. This work remains incomplete, but developments are expected in the near future.
 
-## General maintenance work (Martin Albrecht)
+## General maintenance work (Martin Albrecht, Marc Stevens)
 
-In addition to developing new features, FPLLL days also serve general maintenance tasks. Overall, 12 support tickets were resolved for FPLLL and 15 pull requests merged (this includes the feature PRs mentioned above). For FPYLLL, four PRs were merged.
+In addition to developing new features, FPLLL days also serve general maintenance tasks. Overall, 12 support tickets were resolved for FPLLL and 15 pull requests merged (this includes the feature PRs mentioned above). For FPYLLL, four PRs were merged. Configuration for code testing service TravisCI was optimized to decrease waiting times.
