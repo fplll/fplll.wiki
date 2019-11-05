@@ -26,9 +26,12 @@ Also, these modules (SVP,BKZ,LLL) now accept a more general Gram-Schmidt-object 
 - [Woe18] _Perfect Quadratic forms: an Upper Bound and Challenges in Enumeration_, Wessel van Woerden, Master Thesis: https://www.universiteitleiden.nl/binaries/content/assets/science/mi/scripties/master/2017-2018/msc-scriptie-wpj-van-woerden.pdf
 - [Sch09]  _Computational geometry of positive definite quadratic forms: polyhedral reduction theories, algorithms, and applications_, Achille Schürmann, American Mathematical Society,2009.
 
-## Implement an interative slicer out of G6K (Wessel van Woerden, Emmanuel Doulgerakis & Eamonn Postlethwaite)
+## Implement an iterative slicer out of G6K (Wessel van Woerden, Emmanuel Doulgerakis & Eamonn Postlethwaite)
+The iterative slicer is a simple CVPP algorithm where the preprocessing consists out of a large list of short lattice vectors. The best way to obtain such a large list is to use lattice sieving which makes the algorithm a nice fit with G6K. Given a target vector t the iterative slicer tries to repeatedly translate the target to a smaller representative t' in the coset t+L by a lattice vector in the list; t-t' then gives a lattice vector at distance ||t'|| to t. To find the closest vector this process has to be repeated by randomising the target t leading to the so-called randomized iterative slicer [DLW].
 
-Eamonn: I spent some time trying to make small optimisations to the iterative slicer as provided by Wessel. Currently I am trying to ensure consistency wrt the other CVP solvers in FP(y)LLL and bughunting. 
+We implemented a basic version of the randomized iterative slicer that uses the current sieve database as the preprocessed list. There is ongoing progress in further optimising this, e.g. by reducing polynomial overhead and using nearest neighbour search data structures. We are trying to ensure consistency w.r.t. the other CVP solvers in FP(y)LL
+
+- [DLW] Doulgerakis, E., Laarhoven, T., & de Weger, B. (2019). Finding closest lattice vectors using approximate Voronoi cells. PQCRYPTO. Springer (2019).
 
 ## Tutorial (Maxime Plancon & Marios Mavropoulos Papoudas)
 
