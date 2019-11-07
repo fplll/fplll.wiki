@@ -2,6 +2,8 @@ Blog Post in preparation for the Prometheus project
 
 # FPLLL Days 5
 
+![The room](https://i.imgur.com/luLrlpC.jpg)
+
 The fifth edition of the FPLLL days was held last week (Oct 28th - Nov 1st) at Royal Holloway, University of London. It aimed at bringing together researchers working on lattice algorithms and their implementations; while originally initiated to maintain the FPLLL library itself, it now welcomes any software development projects related to lattices. It was attended by 23 participants who quickly started to collaborate on projects.
 
 ## Dual mode for G6K (Léo Ducas & Michael Walter)
