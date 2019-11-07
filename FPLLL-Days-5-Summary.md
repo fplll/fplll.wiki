@@ -45,12 +45,35 @@ Reworked the existing python tutorial : reorganisation into sections, adding new
 
 ## Threadpool & Multithreaded Enumeration (Marc Stevens)
 
-There seem to be repeated efforts to 'beat' single-core FPLLL enumeration with new parallel enumeration implementations. However, FPLLL supports external enumeration libraries, once added to support the parallel enumeration library https://github.com/cr-marcstevens/fplll-extenum.
-Earlier, instead of integrating it, we ported only other code techniques to FPLLL and added support for external enumeration.
-This time, we embedded fplll-extenum as an optional feature as fplll/enum-parallel and, if enabled, sets it as the default using the external enumeration API.
+There seem to be repeated efforts to improve single-core FPLLL enumeration with parallel enumeration implementations. FPLLL had only single-core enumeration, but supports external enumeration libraries to allow parallel enumeration implementations, in particular the parallel enumeration library https://github.com/cr-marcstevens/fplll-extenum.
+We embedded fplll-extenum as an optional feature as fplll/enum-parallel and, if enabled, sets it as the default using the external enumeration API. As fplll/enum-parallel is fully templated and inlined, compilation times will increase significantly. Hence, configure allows setting an upper limit on the compiled enumeration dimensions:
+
+```
+   # set max parallel enumeration dimension default=120, max=160, disabled=0
+   ./configure --with-max-parallel-enum-dim=<val>
+```
+
 We also moved its C++11 threadpool implementation to FPLLL's core, making it available for all FPLLL subsystems.
-As fplll/enum-parallel is fully templated and inlined, compilation times will increase significantly.
-Hence, configure allows setting an upper limit on the compiled enumeration dimensions.
+By default it will use all available cores on a machine.
+
+```
+   // C++
+   #include <fplll/fplll.h>
+   void example()
+   {
+      // set to use N threads, N=-1 will use number of cores on machine
+      int thrnum = fplll::set_threads(N);
+      // both functions return the actual number of threads 1<=N<=#cores
+      thrunm = fplll::get_threads();
+   }
+```
+
+```
+   # python -i
+   from fpylll.util import FPLLL
+   FPLLL.set_threads(-1)
+   print FPLLL.get_threads()
+```
 
 Additionally, work was started on a simpler parallel enumeration inside FPLLL making effective use of all available API's: threadpool, single core enumeration with and without subtree, and evaluators. The code does not seem to be working fully correctly yet.
 
