@@ -28,6 +28,42 @@ Also, these modules (SVP,BKZ,LLL) now accept a more general Gram-Schmidt-object 
 - [Woe18] _Perfect Quadratic forms: an Upper Bound and Challenges in Enumeration_, Wessel van Woerden, Master Thesis: https://www.universiteitleiden.nl/binaries/content/assets/science/mi/scripties/master/2017-2018/msc-scriptie-wpj-van-woerden.pdf
 - [Sch09]  _Computational geometry of positive definite quadratic forms: polyhedral reduction theories, algorithms, and applications_, Achille Schürmann, American Mathematical Society,2009.
 
+The following code gives an example how to apply BKZ on a Gram matrix. [Thanks to @malb for the Python-wiring]
+```
+from fpylll import *
+from copy import copy
+
+# Generating a random matrix A
+A = IntegerMatrix(20, 20, int_type="mpz")
+A.randomize("uniform", bits=20)
+
+# Construct its Gram-matrix analogue: G = A*A^T
+G = A*copy(A).transpose()
+
+# Set a default BKZ strategy
+param = BKZ.Param(block_size=20, strategies=BKZ.DEFAULT_STRATEGY)
+
+# Make copies of A and G to keep track of reduction.
+G1 = copy(G);
+A1 = copy(A);
+
+# Normal GSO-based BKZ
+M = GSO.Mat(A)
+lll_obj = LLL.Reduction(M)
+bkz = BKZ.Reduction(M,lll_obj,param);
+bkz()
+print "First row of A reduced from square norm " + str(A1[0].norm()**2) + " to square norm " + str(A[0].norm()**2); 
+
+# Gram GSO-based BKZ
+MG = GSO.Mat(G, gram = True)
+lll_objG = LLL.Reduction(MG)
+bkzG = BKZ.Reduction(MG, lll_objG, param)
+bkzG()
+print "Most upperleft entry of G reduced from " + str(G1[0,0]) + " to " + str(G[0,0]); 
+```
+Running yields something like `First row of A reduced from square norm 8.6892393217e+12 to square norm 1.62752859833e+12` and 
+`Most upperleft entry of G reduced from 8689239321696 to 1627528598326`
+
 ## Implement an iterative slicer out of G6K (Wessel van Woerden, Emmanuel Doulgerakis & Eamonn Postlethwaite)
 The iterative slicer is a simple CVPP algorithm where the preprocessing consists out of a large list of short lattice vectors. The best way to obtain such a large list is to use lattice sieving which makes the algorithm a nice fit with G6K. Given a target vector t the iterative slicer tries to repeatedly translate the target to a smaller representative t' in the coset t+L by a lattice vector in the list; t-t' then gives a lattice vector at distance ||t'|| to t. To find the closest vector this process has to be repeated by randomising the target t leading to the so-called randomized iterative slicer [DLW].
 
