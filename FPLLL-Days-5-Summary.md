@@ -29,7 +29,7 @@ Also, these modules (SVP,BKZ,LLL) now accept a more general Gram-Schmidt-object 
 - [Sch09]  _Computational geometry of positive definite quadratic forms: polyhedral reduction theories, algorithms, and applications_, Achille Schürmann, American Mathematical Society,2009.
 
 The following code gives an example how to apply BKZ on a Gram matrix. [Thanks to @malb for the Python-wiring]
-```
+``` python
 from fpylll import *
 from copy import copy
 
@@ -61,8 +61,11 @@ bkzG = BKZ.Reduction(MG, lll_objG, param)
 bkzG()
 print "Most upperleft entry of G reduced from " + str(G1[0,0]) + " to " + str(G[0,0]); 
 ```
-Running yields something like `First row of A reduced from square norm 8.6892393217e+12 to square norm 1.62752859833e+12` and 
-`Most upperleft entry of G reduced from 8689239321696 to 1627528598326`
+Running yields something like 
+```
+First row of A reduced from square norm 8.6892393217e+12 to square norm 1.62752859833e+12
+`Most upperleft entry of G reduced from 8689239321696 to 1627528598326
+```
 
 ## Implement an iterative slicer out of G6K (Wessel van Woerden, Emmanuel Doulgerakis & Eamonn Postlethwaite)
 The iterative slicer is a simple CVPP algorithm where the preprocessing consists out of a large list of short lattice vectors. The best way to obtain such a large list is to use lattice sieving which makes the algorithm a nice fit with G6K. Given a target vector t the iterative slicer tries to repeatedly translate the target to a smaller representative t' in the coset t+L by a lattice vector in the list; t-t' then gives a lattice vector at distance ||t'|| to t. To find the closest vector this process has to be repeated by randomising the target t leading to the so-called randomized iterative slicer [DLW].
