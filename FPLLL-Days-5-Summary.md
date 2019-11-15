@@ -159,7 +159,7 @@ In addition to developing new features, FPLLL days also serve general maintenanc
 
 ## Art (Koen de Boer)
 
-![](https://imgur.com/tCbaUpA)
-![](https://imgur.com/Ie8y958)
-![](https://imgur.com/ux3cUEO)
-![](https://imgur.com/UcJzlbq)
+![](https://i.imgur.com/tCbaUpA.jpg)
+![](https://i.imgur.com/Ie8y958.jpg)
+![](https://i.imgur.com/ux3cUEO.jpg)
+![](https://i.imgur.com/UcJzlbq.jpg)
