@@ -14,7 +14,7 @@ The goal of this project was to enable this research direction within the curren
 ```bash
 ./hkz.py 60 --profile show --dual-mode True False --challenge-seed 0~20 --workers 4
 ```
-![Average profile (20 lattices) of Primal vs Dual HKZ reduced bases](https://ibin.co/50PnO4Ktzlps.png)
+![Average profile (20 lattices) of Primal vs Dual HKZ reduced bases](https://i.imgur.com/KLcxlSZ.png)
 
 - [YD18] _Second Order Statistical Behavior of LLL and BKZ_, Yang Yu, Léo Ducas, (SAC 2017)
 - [BDW18] _Measuring, simulating and exploiting the head concavity phenomenon in BKZ_, Shi Bai and Damien Stehlé and Weiqiang Wen (Asiacrypt 2018)
@@ -156,3 +156,10 @@ Building on previous work such as (https://link.springer.com/chapter/10.1007/978
 ## General maintenance work (Martin Albrecht, Marc Stevens)
 
 In addition to developing new features, FPLLL days also serve general maintenance tasks. Overall, 12 support tickets were resolved for FPLLL and 15 pull requests merged (this includes the feature PRs mentioned above). For FPYLLL, four PRs were merged. Configuration for code testing service TravisCI was optimized to decrease waiting times.
+
+## Art (Koen de Boer)
+
+![](https://imgur.com/tCbaUpA)
+![](https://imgur.com/Ie8y958)
+![](https://imgur.com/ux3cUEO)
+![](https://imgur.com/UcJzlbq)
