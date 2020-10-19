@@ -10,6 +10,6 @@ The rest is TBD.
 
 ## Attending ##
 
-*Please sign up on Zulip and add your name below. If you don't have edit rights here, send an e-mail to the organiser (Martin Albrecht)*
+*Please sign up on Zulip and add your name and time zone below. If you don't have edit rights here, send an e-mail to the organiser (Martin Albrecht)*
 
-- [Martin R. Albrecht](https://malb.io)
+- [Martin R. Albrecht](https://malb.io) GMT
