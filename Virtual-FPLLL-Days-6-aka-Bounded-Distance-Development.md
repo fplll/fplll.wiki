@@ -16,3 +16,4 @@ The rest is TBD.
 - Joe Rowell, GMT
 - Marc Stevens, GMT+1 (Amsterdam)
 - Wessel van Woerden, GMT+1 (Amsterdam)
+- Shi Bai, GMT+8 (Beijing)
