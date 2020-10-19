@@ -1,5 +1,15 @@
-# Format #
+## Format ##
 
-# Medium #
+We are going to coordinate using https://fplll-days-6.zulipchat.com/ 
 
-# Projects #
+The rest is TBD.
+
+## Projects ##
+
+*Add project ideas here*
+
+## Attending ##
+
+*Please sign up on Zulip and add your name below. If you don't have edit rights here, send an e-mail to the organiser (Martin Albrecht)*
+
+- [Martin R. Albrecht](https://malb.io)
