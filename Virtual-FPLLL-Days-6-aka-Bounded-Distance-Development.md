@@ -13,4 +13,5 @@ The rest is TBD.
 *Please sign up on Zulip and add your name and time zone below. If you don't have edit rights here, send an e-mail to the organiser (Martin Albrecht)*
 
 - [Martin R. Albrecht](https://malb.io) GMT
+- Joe Rowell, GMT
 - Marc Stevens, GMT+1 (Amsterdam)
