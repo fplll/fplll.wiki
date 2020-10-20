@@ -18,3 +18,4 @@ The rest is TBD.
 - Wessel van Woerden, GMT+1 (Amsterdam)
 - Shi Bai, GMT+8 (Beijing)
 - Emmanouil Doulgerakis, GMT+1
+- Fernando Virdia, GMT
