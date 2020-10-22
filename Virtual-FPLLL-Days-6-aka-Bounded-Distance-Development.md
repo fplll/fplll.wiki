@@ -23,3 +23,4 @@ The rest is TBD.
 - Shi Bai, GMT+8 (Beijing)
 - Emmanouil Doulgerakis, GMT+1
 - Fernando Virdia, GMT
+- Jens Zumbragel, GMT+1
