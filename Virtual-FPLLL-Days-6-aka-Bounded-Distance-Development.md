@@ -27,11 +27,39 @@ G6K could do with a higher-level BKZ calling point.
 
 ### Friendlier FP(y)LLL: SVP/CVP ###
 
-Calling `CVP.closest_vector` is usually the last thing you want to do if you want your answer quickly. Make it do the right thing™.
+Calling `CVP.closest_vector` is usually the last thing you want to do if you want your answer quickly. Make it do the right thing™
+
+### Friendlier FP(y)LLL: BDD 
+
+I've written about 50 versions of something akin to `BDD.closest_vector` by reducing to uSVP. Something like this should be available in FPyLLL (using the ADSP16 success condition).
 
 ### Better Sage Integration: Faster Defaults ###
 
 Sage requires `proof=True` to enable the fast, good stuff for BKZ. That won't change, but we could preprocess with `proof=False` first to make the final provably correct run cheaper.
+
+### Better Sage Integration: Balanced lifting of integers mod `q` ###
+
+Ad something like this to ``ZZ.lift()``, `matrix(ZZ).lift()`` and ``vector(ZZ).lift()``
+
+```python
+def balanced_lift(e):
+    """
+    Lift e mod q to integer such that result is between -q/2 and q/2
+
+    :param e: a value or vector mod q
+
+    """
+    from sage.rings.finite_rings.integer_mod import is_IntegerMod
+
+    q = e.base_ring().order()
+    if is_IntegerMod(e):
+        e = ZZ(e)
+        if e > q//2:
+            e -= q
+        return e
+    else:
+        return vector(balanced_lift(ee) for ee in e)
+```
 
 ### Gram-BKZ for Sage ###
 
