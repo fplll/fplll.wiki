@@ -63,6 +63,12 @@ def balanced_lift(e):
 
 ### Gram-BKZ for Sage ###
 
+### BDGL sieve for G6K ###
+
+Implement the asymptotic fastest sieve [1] in G6K.
+
+[1] Anja Becker, Léo Ducas, Nicolas Gama, Thijs Laarhoven, New directions in nearest neighbor searching with applications to lattice sieving, 2016.
+
 ## Attending ##
 
 *Please sign up on Zulip and add your name and time zone below. If you don't have edit rights here, send an e-mail to the organiser (Martin Albrecht)*
