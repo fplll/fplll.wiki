@@ -39,7 +39,7 @@ Sage requires `proof=True` to enable the fast, good stuff for BKZ. That won't ch
 
 ### Better Sage Integration: Balanced lifting of integers mod `q` ###
 
-Ad something like this to ``ZZ.lift()``, `matrix(ZZ).lift()`` and ``vector(ZZ).lift()``
+Ad something like this to ``ZZ.lift()``, ``matrix(ZZ).lift()`` and ``vector(ZZ).lift()``
 
 ```python
 def balanced_lift(e):
