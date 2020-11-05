@@ -7,6 +7,18 @@ We are going to coordinate using https://fplll-days-6.zulipchat.com/
 
 The rest is TBD.
 
+## Schedule ##
+
+We'll meet Thursday, at
+
+ -  9:00 London time
+ - 10:00 Amsterdam time
+ - 17:00 Beijing time
+
+just for everybody to say “hi”. We'll post a link where to meet on the Zulip.
+
+We might have an "afterparty" on Friday evening, depending on appetite for it during the event,
+
 ## Projects ##
 
 *Add project ideas here*
