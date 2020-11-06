@@ -27,6 +27,10 @@ We might have an "afterparty" on Friday evening, depending on appetite for it du
 
 Revisit how we're doing CI. Should we switch to GitHub actions? Should we support more platforms? 
 
+> A. In an effort to ensure that all of our users - whether you build open-source, public or private repositories - receive regular feature updates, security patches and UX/UI enhancements, we are announcing that travis-ci.org will be officially closed down completely no later than December 31st, 2020, allowing us to focus all our efforts on bringing new features and fixes to travis-ci.com and all of our awesome users like yourself on the travis-ci.com domain.
+
+https://docs.travis-ci.com/user/migrate/open-source-repository-migration/#frequently-asked-questions
+
 See
 - https://github.com/fplll/fplll/pull/433 and 
 - https://github.com/fplll/fpylll/pull/184
