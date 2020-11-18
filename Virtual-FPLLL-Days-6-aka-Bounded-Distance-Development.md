@@ -96,7 +96,7 @@ If yes, how to improve Bai-Stehl\'{e}-Wen BKZ simulator?
 
 [CN11] Yuanmi Chen and Phong Q. Nguyen. BKZ 2.0: better lattice security estimates. ASIACRYPT 2011.
 
-[BSW18] Shi Bai, Damien Stehl ́e, and Weiqiang Wen.  Measuring, simulating and exploiting the head concavity phenomenon in BKZ. ASIACRYPT 2018.
+[BSW18] Shi Bai, Damien Stehl\'{e} and Weiqiang Wen.  Measuring, simulating and exploiting the head concavity phenomenon in BKZ. ASIACRYPT 2018.
 
 ### BDGL sieve for G6K ###
 
