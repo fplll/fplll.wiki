@@ -79,6 +79,20 @@ def balanced_lift(e):
 
 ### Gram-BKZ for Sage ###
 
+###On the accuracy in implementing BKZ simulators###
+[Li20] presented a new and simpler heuristic BKZ simulator based on dynamical systems, namely Eq. (43) of [LiNg20].
+It is simpler than but equivalent to Chen-Nguyen's heuristic BKZ simulator (which matches well with experiments) [CN11].
+Experimentally, both simulators exhibit almost the same 
+evolution of RHF with number of tours, provided that the blocksize $\beta$ is reasonably far from the rank $n$ of input lattice. 
+The simulator in [Li20] has no loss of accuracy in implementation, but which occurs in  Chen-Nguyen's  simulator when $\beta$ is close to $n$.
+
+Question: Whether is there the same accuracy issue in implementing Bai-Stehl\'{e}-Wen BKZ simulator [BSW18] when $\beta$ is close to $n$?
+If yes, how to improve Bai-Stehl\'{e}-Wen BKZ simulator?
+[Li20] Jianwei Li. https://github.com/lijianweithu/A-new-and-simpler-BKZ-simulator. 2020.
+[LiNg20] Jianwei Li and Phong Q. Nguyen. A Complete Analysis of the BKZ Lattice Reduction Algorithm. https://eprint.iacr.org/2020/1237.pdf. 2020.
+[CN11] Yuanmi Chen and Phong Q. Nguyen. BKZ 2.0: better lattice security estimates. ASIACRYPT 2011.
+[BSW18] Shi Bai, Damien Stehl ́e, and Weiqiang Wen.  Measuring, simulating and exploiting the head concavity phenomenon in BKZ. ASIACRYPT 2018.
+
 ### BDGL sieve for G6K ###
 
 Implement the asymptotic fastest sieve [1] in G6K.
