@@ -35,6 +35,10 @@ See
 - https://github.com/fplll/fplll/pull/433 and 
 - https://github.com/fplll/fpylll/pull/184
 
+- [X] G6K
+- [ ] FPyLLL
+- [ ] FPLLL
+
 ### Triage Tickets ###
 
 ### Friendlier G6K: BKZ ###
