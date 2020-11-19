@@ -31,7 +31,7 @@ We might have an "afterparty" on Friday evening, depending on appetite for it du
 
 *Add project ideas here*
 
-### CI ###
+### DONE: CI ###
 
 Revisit how we're doing CI. Should we switch to GitHub actions? Should we support more platforms? 
 
@@ -45,7 +45,7 @@ See
 
 - [X] G6K
 - [X] FPyLLL
-- [ ] FPLLL
+- [X] FPLLL
 - [X] Strategizer
 
 ### Triage Tickets ###
