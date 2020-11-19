@@ -114,7 +114,7 @@ These errors are analogous to the LLL/Babai errors described above.
 
 **Solution:**
 
-Increase the precision as described prior. Note that as HouseHolder requires less precision than other methods used in fplll, this should only occur on high dimensional bases.
+Increase the precision as described prior. Note that as HLLL requires less precision than other methods used in fplll, this should only occur on high dimensional bases.
 
 
 
