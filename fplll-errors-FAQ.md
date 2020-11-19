@@ -6,12 +6,14 @@ In this page we disambiguate some of the quite terse error messages used in fpll
 Nothing to do, carry on - your output was successful.
 
 **Solution:** N/A.
+
 **Example:** N/A.
 
 # "" (the empty status)
 **Problem:** 
 This error shouldn't be returned by any part of fplll: the RED_STATUS enum actually doesn't implement this.
 **Solution:** N/A. If this is the only error message you have, you should probably open an issue on this repo.
+
 **Example:** N/A.
 
 # Infinite number in GSO: 
@@ -73,6 +75,57 @@ Either use the proved version of LLL, or use higher precision.
 ***fplll:***
 Here we can simply change the LLL call i.e as opposed to calling ```fast_lll```, we can call ```proved_lll```.
 
- 
+# error in SVP solver:
+This error means that the enumerator did not return a solution to the enumeration.
+
+**Solution:** 
+This really depends on why the enumeration failed. Typically you'll have other error messages than this: if it happens from the default implementation, open a Github issue, as it's probably an error in the implementation.
+
+N.B It's possible that this error can be thrown when enumerating over a basis with large entries (see [#373](https://github.com/fplll/fplll/issues/373)). 
+
+# Error in BKZ:
+This error is actually not used anywhere in fplll at the moment. As a result, all of the advice that applies for the empty error message also applies here.
+
+# Time limit exceeded in BKZ:
+This error means that the time limit parameter set inside the BKZParam object has been exceeded. 
+
+**Solution:**
+
+Increase the time limit. 
+
+In particular, change the following parameter in the constructor (https://github.com/fplll/fplll/blob/115df50bc39b5197662fe3846fa0d9d70670583a/fplll/bkz_param.h#L85). 
+
+This has a direct counterpart in the ```BKZEasyParam``` class in fpylll.
+
+# Loops limit exceeded in BKZ:
+
+This error means, similarly to above, that the maximum number of set loops for BKZ has been exceeded.
+
+**Solution:**
+
+Increase the loop limit. 
+
+In particular, change the following parameter in the constructor (https://github.com/fplll/fplll/blob/115df50bc39b5197662fe3846fa0d9d70670583a/fplll/bkz_param.h#L84). 
+
+This has a direct counterpart in the ```BKZEasyParam``` class in fpylll.
+
+# Error in HLLL | increase of the norm |  error in weak size reduction:
+These errors are analogous to the LLL/Babai errors described above.
+
+**Solution:**
+
+Increase the precision as described prior. Note that as HouseHolder requires less precision than other methods used in fplll, this should only occur on high dimensional bases.
+
+
+
+
+
+
+
+
+
+
+
+
 
  
