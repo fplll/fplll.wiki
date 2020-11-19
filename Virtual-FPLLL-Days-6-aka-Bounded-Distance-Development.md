@@ -104,10 +104,10 @@ Experimentally, both simulators exhibit almost the same
 evolution of RHF with number of tours, provided that the blocksize $\beta$ is reasonably far from the rank $n$ of input lattice. 
 The simulator in [Li20] has no loss of accuracy in implementation, but which occurs in  Chen-Nguyen's  simulator when $\beta$ is close to $n$.
 
-`Question': Whether is there the same accuracy issue in implementing Bai-Stehl\'{e}-Wen BKZ simulator [BSW18] when $\beta$ is close to $n$?
+`Question`: Whether is there the same accuracy issue in implementing Bai-Stehl\'{e}-Wen BKZ simulator [BSW18] when $\beta$ is close to $n$?
 If yes, how to improve Bai-Stehl\'{e}-Wen BKZ simulator?
 
-The answer is `no', based on Fernando Virdia's implementation of both Chen-Nguyen's BKZ simulator and Bai-Stehl\'{e}-Wen BKZ simulator.
+The answer is `no`, based on Fernando Virdia's implementation of both Chen-Nguyen's BKZ simulator and Bai-Stehl\'{e}-Wen BKZ simulator.
 There should be some bugs in the code of Chen-Nguyen's BKZ simulator provided in [Li20].
 
 [Li20] Jianwei Li. https://github.com/lijianweithu/A-new-and-simpler-BKZ-simulator. 2020.
