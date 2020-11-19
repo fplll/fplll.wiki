@@ -46,6 +46,7 @@ See
 - [X] G6K
 - [X] FPyLLL
 - [ ] FPLLL
+- [X] Strategizer
 
 ### Triage Tickets ###
 
