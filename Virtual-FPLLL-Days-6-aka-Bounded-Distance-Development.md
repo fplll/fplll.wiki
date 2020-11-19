@@ -17,6 +17,14 @@ We'll meet Thursday, at
 
 just for everybody to say “hi”. We'll post a link where to meet on the Zulip.
 
+We'll meet again on Friday, at
+
+ -  9:00 London time
+ - 10:00 Amsterdam time
+ - 17:00 Beijing time
+
+to catch up.
+
 We might have an "afterparty" on Friday evening, depending on appetite for it during the event,
 
 ## Projects ##
@@ -36,7 +44,7 @@ See
 - https://github.com/fplll/fpylll/pull/184
 
 - [X] G6K
-- [ ] FPyLLL
+- [X] FPyLLL
 - [ ] FPLLL
 
 ### Triage Tickets ###
