@@ -77,6 +77,10 @@ def balanced_lift(e):
         return vector(balanced_lift(ee) for ee in e)
 ```
 
+### Lattice Enumeration using Cuda
+
+Review https://github.com/fplll/fplll/pull/447
+
 ### Gram-BKZ for Sage ###
 
 ### On the accuracy in implementing BKZ simulators ###
