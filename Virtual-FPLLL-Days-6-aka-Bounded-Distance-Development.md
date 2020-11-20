@@ -17,13 +17,7 @@ We'll meet Thursday, at
 
 just for everybody to say “hi”. We'll post a link where to meet on the Zulip.
 
-We'll meet again on Friday, at
-
- -  9:00 London time
- - 10:00 Amsterdam time
- - 17:00 Beijing time
-
-to catch up.
+We'll meet again on Friday, at 9:00 London time, 10:00 Amsterdam time, 17:00 Beijing time to catch up.
 
 We might have an "afterparty" on Friday evening, depending on appetite for it during the event,
 
@@ -66,9 +60,11 @@ I've written about 50 versions of something akin to `BDD.closest_vector` by redu
 
 Sage requires `proof=True` to enable the fast, good stuff for BKZ. That won't change, but we could preprocess with `proof=False` first to make the final provably correct run cheaper.
 
-### Better Sage Integration: Balanced lifting of integers mod `q` ###
+### DONE: Better Sage Integration: Balanced lifting of integers mod `q` ###
 
-Ad something like this to ``ZZ.lift()``, ``matrix(ZZ).lift()`` and ``vector(ZZ).lift()``
+Turns out this was in Sage all along under the name `lift_centered()`.
+
+Add something like this to ``ZZ.lift()``, ``matrix(ZZ).lift()`` and ``vector(ZZ).lift()``
 
 ```python
 def balanced_lift(e):
