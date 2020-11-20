@@ -140,7 +140,7 @@ Implement the asymptotic fastest sieve [1] in G6K.
 - Jens Zumbragel, GMT+1
 - Simon Pohmann, GMT+1
 - Jianwei Li, GMT
-- Joël Felderhoff GTM+1 (Lyon)
+- Joël Felderhoff, GTM+1 (Lyon)
 
 ### Organisers ###
 
