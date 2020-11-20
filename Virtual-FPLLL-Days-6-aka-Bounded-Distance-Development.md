@@ -25,6 +25,11 @@ We might have an "afterparty" on Friday evening, depending on appetite for it du
 
 *Add project ideas here*
 
+### DONE: Resolved old tickets ###
+Fplll had some outstanding issues that needed resolving and/or investigating. These primarily concerned documentation for what fplll errors meant and how to resolve them.
+
+In particular issues #244 and #448 were resolved (Joe) with a further PR open for issue #190. Preliminary investigations were made in numerical stability issues cf. issue #430 and examples for fplll (cf. #235 and #443), but these are not yet finished.
+
 ### DONE: CI ###
 
 Revisit how we're doing CI. Should we switch to GitHub actions? Should we support more platforms? 
